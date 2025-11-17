@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assistente Ativo de Anamnese Ginecológica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoVBL5gI9kLmbG0C+wFjrAaBFriIeA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" integrity="sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTlrdUmTzrDgektczlKNRRhy5X5AAOnx5S09ydFYWWNSfcEqDTTHgtNA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // New color palette from user
+              blue: {
+                50: '#F3F8FF',
+                100: '#DCEBFF',
+                200: '#BFD9FF',
+                300: '#9BC5FF',
+                400: '#78B1FF',
+                500: '#63a1ff', // Added for hover
+                900: '#263B8A'  // Added for text
+              },
+              green: {
+                50: '#F2FBF6',
+                100: '#D5F3E1',
+                200: '#B4E9C9',
+                300: '#8EDDB0',
+                400: '#6BCC96',
+                800: '#1C6B48' // Added for text
+              },
+              pink: {
+                50: '#FFF6FA',
+                100: '#FFE4EF',
+                200: '#FFCDE0'
+              },
+              // Semantic mapping
+              'background': '#F3F8FF',      // new blue-50
+              'surface': '#ffffff',        // white
+              'primary': '#78B1FF',        // new blue-400
+              'primary-hover': '#63a1ff',  // new blue-500
+              'secondary': '#6BCC96',      // new green-400
+              'text-primary': '#1e293b',   // slate-800 (unchanged)
+              'text-secondary': '#475569', // slate-600 (unchanged)
+              'border': '#e2e8f0',         // slate-200 (unchanged)
+              'success': '#6BCC96',       // new green-400
+              'warning': '#f59e0b',       // amber-500 (unchanged)
+              'danger': '#dc2626',        // red-600 (unchanged)
+              'info': '#78B1FF',          // new blue-400
+            },
+            transitionProperty: {
+              'height': 'height',
+              'max-height': 'max-height',
+            }
+          },
+        },
+        plugins: [],
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-background">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

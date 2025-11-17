@@ -1,0 +1,7 @@
+{
+  "name": "Assistente Ativo de Anamnese Ginecológica",
+  "description": "Assistente que escuta a consulta ginecológica em tempo real, separa falas, transcreve, identifica informações clínicas, constrói árvore dinâmica de perguntas e preenche anamnese completa.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
